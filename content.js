@@ -20,93 +20,93 @@ window.CET_CONTENT = {
     {
       "id": "n03",
       "date": "2026-12-17",
-      "src": "CGTN·Culture",
-      "title": "CMG unveils theme, logo and mascots for 2027 Spring Festival Gala",
-      "link": "https://news.cgtn.com/news/2026-12-17/CMG-unveils-theme-and-logo-for-2027-Spring-Festival-Gala-1SWAgBaksPm/p.html"
-    },
-    {
-      "id": "n04",
-      "date": "2026-12-17",
       "src": "CGTN·China",
       "title": "China adds 20 countries to Hainan visa-free list in six new measures",
       "link": "https://news.cgtn.com/news/2026-12-17/China-adds-20-countries-to-Hainan-visa-free-list-in-six-new-measures-1SX6Gz4PekE/p.html"
     },
     {
-      "id": "n05",
-      "date": "2026-12-14",
+      "id": "n04",
+      "date": "2026-12-15",
       "src": "CGTN·Travel",
-      "title": "A Chinese Village in Miami? Yes, Really!",
-      "link": "https://news.cgtn.com/news/2026-12-14/A-Chinese-Village-in-Miami-Yes-Really--1SSgDOdufM4/p.html"
+      "title": "Above the clouds: Mornings on Jingmai Mountain",
+      "link": "https://news.cgtn.com/news/2026-12-15/Above-the-clouds-Mornings-on-Jingmai-Mountain-1STq2j4OqEo/p.html"
+    },
+    {
+      "id": "n05",
+      "date": "2026-12-11",
+      "src": "CGTN·Culture",
+      "title": "Which films topped critics'shared lists of 2026?",
+      "link": "https://news.cgtn.com/news/2026-12-11/Which-films-topped-critics-shared-lists-of-2026--1SMTkUDLO7e/p.html"
     },
     {
       "id": "n06",
-      "date": "2026-12-13",
-      "src": "CGTN·Sports",
-      "title": "China's Wang Chuqin, Sun Yingsha win mixed doubles title at WTT Finals",
-      "link": "https://news.cgtn.com/news/2026-12-13/China-s-Wang-Chuqin-Sun-Yingsha-win-mixed-doubles-title-at-WTT-Finals-1SPRDPVZVzq/p.html"
-    },
-    {
-      "id": "n07",
       "date": "2026-12-11",
       "src": "CGTN·Business",
       "title": "What's next for China's economy in 2027?",
       "link": "https://news.cgtn.com/news/2026-12-11/What-s-next-for-China-s-economy-in-2027--1SN79FGBwzK/p.html"
     },
     {
-      "id": "n08",
+      "id": "n07",
       "date": "2026-12-11",
       "src": "CGTN·Business",
       "title": "How China is shaping its next stage of development",
       "link": "https://news.cgtn.com/news/2026-12-11/How-China-is-shaping-its-next-stage-of-development-1SMSUwEXepi/p.html"
     },
     {
-      "id": "n09",
+      "id": "n08",
       "date": "2026-12-11",
       "src": "CGTN·Business",
       "title": "China's economic priorities for 2027",
       "link": "https://news.cgtn.com/news/2026-12-11/-China-s-economic-priorities-for-2027-1SMW1QhVn2w/p.html"
     },
     {
-      "id": "n10",
-      "date": "2026-12-10",
+      "id": "n09",
+      "date": "2026-12-09",
       "src": "CGTN·Culture",
-      "title": "A journey of mutual discovery",
-      "link": "https://news.cgtn.com/news/2026-12-10/A-journey-of-mutual-discovery-1SLhPkgOgaA/p.html"
+      "title": "Bold visions and Asian premieres showcase new possibilities at HIIFF",
+      "link": "https://news.cgtn.com/news/2026-12-09/Bold-visions-and-Asian-premieres-showcase-new-possibilities-at-HIIFF-1SJxveE5R5u/p.html"
+    },
+    {
+      "id": "n10",
+      "date": "2026-12-07",
+      "src": "CGTN·Culture",
+      "title": "HIIFF 2026: Locarno artistic director sees vitality in Chinese cinema",
+      "link": "https://news.cgtn.com/news/2026-12-07/HIIFF-2026-Locarno-artistic-director-sees-vitality-in-Chinese-cinema-1SFVpydfUeA/p.html"
     },
     {
       "id": "n11",
-      "date": "2026-12-08",
+      "date": "2026-12-07",
       "src": "CGTN·Travel",
-      "title": "Watching the fish lantern dance vs. actually trying it",
-      "link": "https://news.cgtn.com/news/2026-12-08/Watching-the-fish-lantern-dance-vs-actually-trying-it--1SI7uqnlzZC/p.html"
+      "title": "Around the world in one afternoon: Beijing World Park",
+      "link": "https://news.cgtn.com/news/2026-12-07/Around-the-world-in-one-afternoon-Beijing-World-Park-1SGcmGDKLu0/p.html"
     },
     {
       "id": "n12",
-      "date": "2026-12-07",
-      "src": "CGTN·Culture",
-      "title": "Blue carpet, global voices: Hainan film festival opens",
-      "link": "https://news.cgtn.com/news/2026-12-07/Blue-carpet-global-voices-Hainan-film-festival-opens-1SG7rZVe5Xy/p.html"
+      "date": "2026-11-25",
+      "src": "CGTN·Travel",
+      "title": "How the Hani people shaped a living landscape through coexistence",
+      "link": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html"
     },
     {
       "id": "n13",
-      "date": "2026-11-26",
-      "src": "CGTN·Travel",
-      "title": "Following the seasons: The wisdom of Xinjiang's Kazakh herders",
-      "link": "https://news.cgtn.com/news/2026-11-26/Following-the-seasons-The-wisdom-of-Xinjiang-s-Kazakh-herders-1SnZanWEJs4/p.html"
+      "date": "2026-11-22",
+      "src": "CGTN·Sports",
+      "title": "Hong Kong Bulls and Jiangxi Daqian pull off CBA Club Cup upsets",
+      "link": "https://news.cgtn.com/news/2026-11-22/Hong-Kong-Bulls-and-Jiangxi-Daqian-pull-off-CBA-Club-Cup-upsets-1SgZuoeY4da/p.html"
     },
     {
       "id": "n14",
-      "date": "2026-11-17",
+      "date": "2026-11-14",
       "src": "CGTN·Sports",
-      "title": "Wirtz bags brace as Germany thrashes Netherlands 5-0 in Nations League",
-      "link": "https://news.cgtn.com/news/2026-11-17/Wirtz-bags-brace-as-Germany-thrashes-Netherlands-5-0-in-Nations-League-1S8PwntxC9i/p.html"
+      "title": "Dakar 2026 closes as Africa's historic first Olympic event ends",
+      "link": "https://news.cgtn.com/news/2026-11-14/Dakar-2026-closes-as-Africa-s-historic-first-Olympic-event-ends-1S3SXhztBfy/p.html"
     },
     {
       "id": "n15",
-      "date": "2026-10-26",
+      "date": "2026-10-29",
       "src": "CGTN·Sports",
-      "title": "Chen Yi crowned in women's singles at table tennis Asian Championships",
-      "link": "https://news.cgtn.com/news/2026-10-26/Chen-Yi-crowned-in-women-s-singles-at-table-tennis-Asian-Championships-1RydnRZWy7C/p.html"
+      "title": "Hong Kexin claims gold for China at World Wrestling Championships",
+      "link": "https://news.cgtn.com/news/2026-10-29/Hong-Kexin-claims-gold-for-China-at-World-Wrestling-Championships-1RDbGrrMclG/p.html"
     }
   ],
   "readings": [
